@@ -1,0 +1,32 @@
+
+        .card{
+  transform-style: preserve-3d;
+  transition: 1s ease;
+}
+
+.card:hover{
+  transform: rotateY(180deg);
+}
+
+.front-card,
+.back-card{
+  backface-visibility: hidden;
+  border-radius: 8px;
+}
+
+.back-card{
+    color: #000;
+    background-color: transparent;
+    transform: rotateY(180deg);
+    text-align: centet;
+}
+
+::-webkit-scrollbar {
+  width: 1px;
+  display: none;
+}
+
+/* Track */
+::-webkit-scrollbar-track {
+  background: #f1f1f1; 
+}

@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CC page</title>
+    <link rel="stylesheet" href="../asset/css/page.css">
+    <script src="https://unpkg.com/@tailwindcss/browser@4"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" integrity="sha512-7eHRwcbYkK4d9g/6tD/mhkf++eoTHwpNM9woBxtPUBWm67zeAfFC+HrdoE2GanKeocly/VxeLvIqwvCdk7qScg==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    
+</head>
+<body>
+    <div class="main relative">
+        <header class="text-gray-400 bg-[#202020] body-font">
+            <div class="container mx-auto flex flex-wrap p-5 flex-col md:flex-row items-center">
+              <a class="flex title-font font-medium items-center text-white mb-4 md:mb-0">
+                <span class="ml-3 text-4xl">CARD</span>
+              </a>
+              <nav class="md:ml-auto flex flex-wrap items-center text-base justify-center">
+                <a class="mr-5 hover:text-white">Home</a>
+                <a class="mr-5 hover:text-white">Cible</a>
+                <a class="mr-5 hover:text-white">Get Card</a>
+                <a class="mr-5 hover:text-white">About Us</a>
+              </nav>
+            </div>
+          </header>
+
+          <section class="text-gray-600 body-font bg-[#202020]">
+            <div class="container px-5 py-16 mx-auto flex flex-wrap items-center">
+              <div class="lg:w-3/6 md:w-1/2 md:pr-16 lg:pr-0 pr-0">
+                <h1 class="title-font font-medium leading-[5rem] text-[5rem] flex gap-5 flex-col text-[#f9f9f9]">
+                    <span class="font-bold">Know more</span>
+                    <span class="font-bold">About You’r</span>
+                    <span class="font-bold">Card</span>
+                </h1>
+                <div class="flex flex-col mt-10 justify-start items-start gap-5">
+                    <input type="text" placeholder="Enter you'r card name.." class="border-[1px] border-[#f9f9f9] h-12 list-none rounded-lg p-2 text-[#f9f9f9] text-xl">
+                    <button class="text-sm bg-[#f9f9f9] h-8 w-[10vw] rounded-lg">Find It</button>
+                </div>
+              </div>
+              <div class="card lg:w-2/5 md:w-1/2 relative  rounded-lg p-8 flex flex-col justify-center h-full  md:ml-auto w-full mt-10 md:mt-0">
+                
+                    <div class="front-card bg-zinc-100 flex flex-col gap-5 p-5">
+                        <h2 class="font-semibold">
+                           Name of Card!!
+                        </h2>
+                        <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Atque, sequi?</p>
+                       <div class="card_details flex w-full gap-12">
+                        <ul>
+                            <li>Details_00</li>
+                            <li>Details_01</li>
+                            <li>Details_02</li>
+                        </ul>
+                        <ul>
+                            <li>Details_03</li>
+                            <li>Details_04</li>
+                            <li>Details_05</li>
+                        </ul>
+                       </div>
+                       <div class="btn_container">
+                        <button>Apply Now</button>
+                       </div>
+                    </div>
+                    <div class="back-card absolute flex">
+                        <img src="../cc_img/Amazon-Pay-ICICI-Bank-Credit-Card.webp">
+                    </div>
+              
+
+              </div>
+            </div>
+            <div class="overflow-x-auto relative  whitespace-nowrap flex flex-row gap-1  w-full h-full p-3" id="slide_box">
+            </div>
+        </section>
+        
+        
+        
+          
+    </div>
+
+    <script src="../asset/javascript/page.js"></script>
+</body>
+</html>
